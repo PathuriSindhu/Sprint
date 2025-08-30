@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="listeners.ListenersImplementationClass"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="practo_Execution.Cancel_AppointmentTest">
+        <methods>
+          <include name="launch"/>
+          <include name="close"/>
+          <include name="login"/>
+          <include name="CancelTest"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- practo_Execution.Cancel_AppointmentTest -->
+      <class name="practo_Execution.VideoConsultationTest">
+        <methods>
+          <include name="launch"/>
+          <include name="close"/>
+          <include name="login"/>
+          <include name="videoconsultTest"/>
+          <include name="logout"/>
+        </methods>
+      </class> <!-- practo_Execution.VideoConsultationTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

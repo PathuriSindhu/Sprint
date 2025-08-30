@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="2" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Report Configuration]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case BookAppointmentTest is started]]>
+    </line>
+    <line>
+      <![CDATA[Appointment Confirmed]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case BookAppointmentTest is success]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case RescheduleTest is started]]>
+    </line>
+    <line>
+      <![CDATA[Appointment Confirmed]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case RescheduleTest is success]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case CancelTest is started]]>
+    </line>
+    <line>
+      <![CDATA[Screenshot captured for failed test: CancelTest]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case videoconsultTest is started]]>
+    </line>
+    <line>
+      <![CDATA[Screenshot captured for failed test: videoconsultTest]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case ArticleTest is started]]>
+    </line>
+    <line>
+      <![CDATA[Want to Lose Some Weight During the Pandemic, while at Home?]]>
+    </line>
+    <line>
+      <![CDATA[---Execution of the test case ArticleTest is success]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-30T15:20:26 IST" name="Suite" finished-at="2025-08-30T15:32:44 IST" duration-ms="738918">
+    <groups>
+    </groups>
+    <test started-at="2025-08-30T15:20:26 IST" name="Test" finished-at="2025-08-30T15:32:44 IST" duration-ms="738918">
+      <class name="practo_Execution.Cancel_AppointmentTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:practo_Execution.Cancel_AppointmentTest@229f66ed]" started-at="2025-08-30T15:26:34 IST" name="launch" finished-at="2025-08-30T15:27:09 IST" duration-ms="34693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:practo_Execution.Cancel_AppointmentTest@229f66ed]" started-at="2025-08-30T15:27:09 IST" name="login" finished-at="2025-08-30T15:28:12 IST" duration-ms="62716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="CancelTest()[pri:0, instance:practo_Execution.Cancel_AppointmentTest@229f66ed]" started-at="2025-08-30T15:28:12 IST" name="CancelTest" finished-at="2025-08-30T15:28:55 IST" duration-ms="42743" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"partial link text","selector":"Cancel Appointment"}
+  (Session info: chrome=139.0.7258.139)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [750dc807ae87d7a6d5f08a692fe7e96c, findElement {value=Cancel Appointment, using=partial link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\PATURI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60119}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60119/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 750dc807ae87d7a6d5f08a692fe7e96c]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"partial link text","selector":"Cancel Appointment"}
+  (Session info: chrome=139.0.7258.139)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [750dc807ae87d7a6d5f08a692fe7e96c, findElement {value=Cancel Appointment, using=partial link text}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\PATURI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60119}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60119/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 750dc807ae87d7a6d5f08a692fe7e96c
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy18.getWrappedElement(Unknown Source)
+at org.openqa.selenium.remote.WebElementToJsonConverter.apply(WebElementToJsonConverter.java:48)
+at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:474)
+at practo_Execution.Cancel_AppointmentTest.CancelTest(Cancel_AppointmentTest.java:36)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+            <line>
+              <![CDATA[---Execution of the test case CancelTest is started]]>
+            </line>
+            <line>
+              <![CDATA[Screenshot captured for failed test: CancelTest]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CancelTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:practo_Execution.Cancel_AppointmentTest@229f66ed]" started-at="2025-08-30T15:28:55 IST" name="logout" finished-at="2025-08-30T15:28:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="close()[pri:0, instance:practo_Execution.Cancel_AppointmentTest@229f66ed]" started-at="2025-08-30T15:28:55 IST" name="close" finished-at="2025-08-30T15:28:55 IST" duration-ms="402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- practo_Execution.Cancel_AppointmentTest -->
+      <class name="practo_Execution.ReadArticleTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:practo_Execution.ReadArticleTest@662ac478]" started-at="2025-08-30T15:30:55 IST" name="launch" finished-at="2025-08-30T15:31:28 IST" duration-ms="33149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:practo_Execution.ReadArticleTest@662ac478]" started-at="2025-08-30T15:31:28 IST" name="login" finished-at="2025-08-30T15:32:28 IST" duration-ms="60581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="ArticleTest()[pri:0, instance:practo_Execution.ReadArticleTest@662ac478]" started-at="2025-08-30T15:32:28 IST" name="ArticleTest" finished-at="2025-08-30T15:32:42 IST" duration-ms="13398" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[---Execution of the test case ArticleTest is started]]>
+            </line>
+            <line>
+              <![CDATA[Want to Lose Some Weight During the Pandemic, while at Home?]]>
+            </line>
+            <line>
+              <![CDATA[---Execution of the test case ArticleTest is success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ArticleTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:practo_Execution.ReadArticleTest@662ac478]" started-at="2025-08-30T15:32:42 IST" name="logout" finished-at="2025-08-30T15:32:42 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="close()[pri:0, instance:practo_Execution.ReadArticleTest@662ac478]" started-at="2025-08-30T15:32:42 IST" name="close" finished-at="2025-08-30T15:32:44 IST" duration-ms="2703" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- practo_Execution.ReadArticleTest -->
+      <class name="practo_Execution.RescheduleAppointmentTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:practo_Execution.RescheduleAppointmentTest@217ed35e]" started-at="2025-08-30T15:24:05 IST" name="launch" finished-at="2025-08-30T15:24:40 IST" duration-ms="35125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:practo_Execution.RescheduleAppointmentTest@217ed35e]" started-at="2025-08-30T15:24:40 IST" name="login" finished-at="2025-08-30T15:25:31 IST" duration-ms="51568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="RescheduleTest()[pri:0, instance:practo_Execution.RescheduleAppointmentTest@217ed35e]" started-at="2025-08-30T15:25:31 IST" name="RescheduleTest" finished-at="2025-08-30T15:26:34 IST" duration-ms="62591" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[---Execution of the test case RescheduleTest is started]]>
+            </line>
+            <line>
+              <![CDATA[Appointment Confirmed]]>
+            </line>
+            <line>
+              <![CDATA[---Execution of the test case RescheduleTest is success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- RescheduleTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:practo_Execution.RescheduleAppointmentTest@217ed35e]" started-at="2025-08-30T15:26:34 IST" name="logout" finished-at="2025-08-30T15:26:34 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="close()[pri:0, instance:practo_Execution.RescheduleAppointmentTest@217ed35e]" started-at="2025-08-30T15:26:34 IST" name="close" finished-at="2025-08-30T15:26:34 IST" duration-ms="406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- practo_Execution.RescheduleAppointmentTest -->
+      <class name="practo_Execution.VideoConsultationTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:practo_Execution.VideoConsultationTest@31190526]" started-at="2025-08-30T15:28:55 IST" name="launch" finished-at="2025-08-30T15:29:28 IST" duration-ms="32780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:practo_Execution.VideoConsultationTest@31190526]" started-at="2025-08-30T15:29:28 IST" name="login" finished-at="2025-08-30T15:30:28 IST" duration-ms="59709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="videoconsultTest()[pri:0, instance:practo_Execution.VideoConsultationTest@31190526]" started-at="2025-08-30T15:30:28 IST" name="videoconsultTest" finished-at="2025-08-30T15:30:52 IST" duration-ms="24812" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertFalse(Assert.java:79)
+at org.testng.Assert.assertFalse(Assert.java:89)
+at practo_Execution.VideoConsultationTest.videoconsultTest(VideoConsultationTest.java:47)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[---Execution of the test case videoconsultTest is started]]>
+            </line>
+            <line>
+              <![CDATA[Screenshot captured for failed test: videoconsultTest]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- videoconsultTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:practo_Execution.VideoConsultationTest@31190526]" started-at="2025-08-30T15:30:53 IST" name="logout" finished-at="2025-08-30T15:30:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="close()[pri:0, instance:practo_Execution.VideoConsultationTest@31190526]" started-at="2025-08-30T15:30:53 IST" name="close" finished-at="2025-08-30T15:30:55 IST" duration-ms="2035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- practo_Execution.VideoConsultationTest -->
+      <class name="practo_Execution.Book_AppointmentTest">
+        <test-method is-config="true" signature="launch()[pri:0, instance:practo_Execution.Book_AppointmentTest@3fc2959f]" started-at="2025-08-30T15:20:26 IST" name="launch" finished-at="2025-08-30T15:21:07 IST" duration-ms="41098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method is-config="true" signature="login()[pri:0, instance:practo_Execution.Book_AppointmentTest@3fc2959f]" started-at="2025-08-30T15:21:07 IST" name="login" finished-at="2025-08-30T15:22:07 IST" duration-ms="60184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="BookAppointmentTest()[pri:0, instance:practo_Execution.Book_AppointmentTest@3fc2959f]" started-at="2025-08-30T15:22:07 IST" name="BookAppointmentTest" finished-at="2025-08-30T15:24:04 IST" duration-ms="117157" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[---Execution of the test case BookAppointmentTest is started]]>
+            </line>
+            <line>
+              <![CDATA[Appointment Confirmed]]>
+            </line>
+            <line>
+              <![CDATA[---Execution of the test case BookAppointmentTest is success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- BookAppointmentTest -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:practo_Execution.Book_AppointmentTest@3fc2959f]" started-at="2025-08-30T15:24:04 IST" name="logout" finished-at="2025-08-30T15:24:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="close()[pri:0, instance:practo_Execution.Book_AppointmentTest@3fc2959f]" started-at="2025-08-30T15:24:04 IST" name="close" finished-at="2025-08-30T15:24:05 IST" duration-ms="715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- practo_Execution.Book_AppointmentTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
